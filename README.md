@@ -26,7 +26,7 @@ from dataclasses import dataclass, field
 @dataclass
 class SakibHasan:
     name: str = "Md. Sakib Hasan"
-    roles: tuple = ("AI Engineer", "Full Stack Developer")
+    roles: tuple = ("AI/ML Engineer")
     location: str = "Dhaka, Bangladesh"
     education: str = "M.Sc. AI & ML @ East West University"
     working_at: str = "Acciptra (Remote)"
