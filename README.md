@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Md. Sakib Hasan — AI Engineer · Full Stack Developer"/>
+<img src="assets/hero.svg" width="100%" alt="Md. Sakib Hasan — AI/ML Engineer"/>
 
 <br/>
 
