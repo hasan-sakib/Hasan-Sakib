@@ -8,9 +8,11 @@
 <a href="mailto:sakibmunshi013@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"/></a>
 <a href="https://raw.githubusercontent.com/hasan-sakib/hasan-sakib/main/Md.%20Sakib%20Hasan.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-FF6B35?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0D1117" alt="Résumé"/></a>
 <a href="https://github.com/hasan-sakib"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub"/></a>
+<a href="https://hasansakib.com/"><img src="https://img.shields.io/badge/Website-00D8A7?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117" alt="Website"/></a>
 
 <img src="https://img.shields.io/badge/Dhaka%2C%20Bangladesh-26A69A?style=flat-square&logo=googlemaps&logoColor=white&labelColor=0D1117" alt="Location"/>
 <img src="https://img.shields.io/badge/Remote-0077B6?style=flat-square&logo=protonvpn&logoColor=white&labelColor=0D1117" alt="Remote"/>
+<img src="https://img.shields.io/badge/IEEE-Published-00629B?style=flat-square&logo=ieee&logoColor=white&labelColor=0D1117" alt="IEEE published"/>
 <img src="https://komarev.com/ghpvc/?username=hasan-sakib&label=Profile%20views&color=0077B6&style=flat-square&labelColor=0D1117" alt="Profile views"/>
 
 </div>
@@ -26,16 +28,23 @@ from dataclasses import dataclass, field
 @dataclass
 class SakibHasan:
     name: str = "Md. Sakib Hasan"
-    roles: tuple = ("AI/ML Engineer")
+    role: str = "AI/ML Engineer"
     location: str = "Dhaka, Bangladesh"
-    education: str = "M.Sc. AI & ML @ East West University"
-    working_at: str = "Acciptra (Remote)"
+    working_at: str = "Acciptra (Remote, Part-time)"
+    education: tuple = (
+        "M.Sc. AI & ML @ East West University (expected Oct 2027)",
+        "B.Sc. CSE, Data Science major @ East West University (2025)",
+    )
 
     focus: list = field(default_factory=lambda: [
-        "Computer Vision",            # detection · segmentation · classification
-        "Self-Supervised Learning",   # strong representations, minimal labels
-        "Model Engineering",          # architectures · transfer learning · training
-        "Full Stack Delivery",        # APIs + UIs that serve ML in production
+        "Computer Vision",            # image classification · document understanding
+        "Self-Supervised Learning",   # strong representations from unlabeled data
+        "Model Engineering",          # architectures · fine-tuning · evaluation
+        "Full Stack Delivery",        # FastAPI + React apps around trained models
+    ])
+
+    exploring: list = field(default_factory=lambda: [
+        "RAG & GraphRAG",             # Neo4j knowledge graphs + open LLMs
     ])
 
     philosophy: str = (
@@ -52,10 +61,69 @@ class SakibHasan:
 <img src="assets/h-focus.svg" width="100%" alt="02 — Where I Go Deep"/>
 <img src="assets/focus.svg" width="100%" alt="Focus areas: Computer Vision, Self-Supervised Learning, Model Engineering, Full-Stack Delivery"/>
 
+<h3>🔬 Featured Work</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🛡️ Self-Supervised Malware Classification + MalSentry**<br/>
+<sub>B.Sc. Thesis · First-author manuscript in preparation</sub>
+
+Converts executable binaries into grayscale images and pretrains a ResNet-50 encoder with **SimCLR**, adding multi-scale feature fusion and SE attention. Served through **MalSentry**, a FastAPI + React web app.
+
+**99%** accuracy on Malimg · **98%** on Maldeb
+
+<sub>`PyTorch` `SimCLR` `ResNet-50` `FastAPI` `React`</sub><br/>
+<a href="https://github.com/acciptra/malsentry">→ Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+**🧾 MY-RECEIPT — Japanese Receipt Extraction**<br/>
+<sub>Acciptra · Visual Document Understanding</sub>
+
+Fine-tuning the **Donut** OCR-free document transformer to extract structured fields from Japanese thermal-paper receipts, part of a system digitizing 10 years of receipt archives. Built the training set by annotating **300 receipts** with field-level labels.
+
+<sub>`Donut` `Hugging Face Transformers` `PyTorch`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🌾 KrishiRAG — GraphRAG vs. Vector RAG**<br/>
+<sub>In progress</sub>
+
+Building a knowledge-graph RAG pipeline on **Neo4j** and comparing it against a vector-retrieval baseline for farmer advisory question answering.
+
+<sub>`Python` `Neo4j` `Qwen3-8B`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**🎬 CreatorHandle — Creator Management Platform**<br/>
+<sub>In progress</sub>
+
+Full-stack platform with a private workspace dashboard and a public portfolio site, with JWT + Google OAuth, role-based access control, and modular CRUD APIs.
+
+<sub>`React 19` `TypeScript` `FastAPI` `PostgreSQL` `Docker` `Traefik`</sub><br/>
+<a href="https://github.com/hasan-sakib/creatorhandle">→ Repository</a>
+
+</td>
+</tr>
+</table>
+
+<h3>📄 Publication</h3>
+
+**Freshwater Fish Species Classification Using Self-Supervised Learning**<br/>
+ICCIT 2025 (28th Int. Conf. on Computer and Information Technology), IEEE · Second author · **99%** accuracy<br/>
+<a href="https://doi.org/10.1109/ICCIT68739.2025.11491126">DOI: 10.1109/ICCIT68739.2025.11491126</a>
+
 <br/>
 
 <img src="assets/h-journey.svg" width="100%" alt="03 — Journey"/>
-<img src="assets/journey.svg" width="100%" alt="M.Sc. in AI & ML at East West University (May 2026 – present); Full-Stack Developer & AI Engineer at Acciptra (Feb 2026 – present)"/>
+<img src="assets/journey.svg" width="100%" alt="AI/ML Engineer at Acciptra (Feb 2026 – present, remote, part-time); M.Sc. in AI & ML at East West University (May 2026 – expected Oct 2027); B.Sc. in CSE, Data Science major, East West University (2022 – 2025)"/>
 
 <br/>
 
@@ -70,11 +138,21 @@ class SakibHasan:
 <tr>
 <td width="150" valign="top"><b>🤖 AI / ML</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,keras,opencv&perline=8&theme=dark" alt="PyTorch, TensorFlow, Keras, OpenCV"/><br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=8&theme=dark" alt="PyTorch, TensorFlow, OpenCV"/><br/>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white&labelColor=0D1117" alt="scikit-learn"/>
 <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black&labelColor=0D1117" alt="Hugging Face Transformers"/>
-<img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&labelColor=0D1117" alt="YOLO"/>
-<img src="https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white&labelColor=0D1117" alt="LLMs"/>
+<img src="https://img.shields.io/badge/Self--Supervised%20Learning-00D8A7?style=flat-square&labelColor=0D1117" alt="Self-Supervised Learning"/>
+<img src="https://img.shields.io/badge/Donut-FF6B35?style=flat-square&labelColor=0D1117" alt="Donut document transformer"/>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>🧠 LLM & RAG</b></td>
+<td>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=0D1117" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white&labelColor=0D1117" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white&labelColor=0D1117" alt="Neo4j"/>
+<img src="https://img.shields.io/badge/RAG%20%C2%B7%20GraphRAG-412991?style=flat-square&labelColor=0D1117" alt="RAG and GraphRAG"/>
+<img src="https://img.shields.io/badge/Qwen3-615CED?style=flat-square&labelColor=0D1117" alt="Qwen3"/>
 </td>
 </tr>
 <tr>
@@ -88,26 +166,27 @@ class SakibHasan:
 </tr>
 <tr>
 <td valign="top"><b>💬 Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=py,ts,js,java,c,mysql&perline=8&theme=dark" alt="Python, TypeScript, JavaScript, Java, C, SQL"/></td>
+<td>
+<img src="https://skillicons.dev/icons?i=py,ts,js&perline=8&theme=dark" alt="Python, TypeScript, JavaScript"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white&labelColor=0D1117" alt="SQL"/>
+</td>
 </tr>
 <tr>
 <td valign="top"><b>🔌 Backend</b></td>
 <td>
-<img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,express,graphql&perline=8&theme=dark" alt="FastAPI, Django, Flask, Node.js, Express, GraphQL"/>
+<img src="https://skillicons.dev/icons?i=fastapi,postgres&perline=8&theme=dark" alt="FastAPI, PostgreSQL"/><br/>
 <img src="https://img.shields.io/badge/REST-FF6B6B?style=flat-square&logo=json&logoColor=white&labelColor=0D1117" alt="REST"/>
+<img src="https://img.shields.io/badge/SQLModel-7E56C2?style=flat-square&labelColor=0D1117" alt="SQLModel"/>
+<img src="https://img.shields.io/badge/JWT%20%C2%B7%20OAuth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white&labelColor=0D1117" alt="JWT and OAuth"/>
 </td>
 </tr>
 <tr>
 <td valign="top"><b>🎨 Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,html,css&perline=8&theme=dark" alt="React, Tailwind, Bootstrap, HTML, CSS"/></td>
-</tr>
-<tr>
-<td valign="top"><b>🗄️ Data Stores</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=8&theme=dark" alt="PostgreSQL, MySQL, MongoDB"/></td>
+<td><img src="https://skillicons.dev/icons?i=react,tailwind,html,css&perline=8&theme=dark" alt="React, Tailwind, HTML, CSS"/></td>
 </tr>
 <tr>
 <td valign="top"><b>☁️ Infra</b></td>
-<td><img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git,linux&perline=8&theme=dark" alt="Docker, Kubernetes, GitHub Actions, Git, Linux"/></td>
+<td><img src="https://skillicons.dev/icons?i=docker,aws,git,linux&perline=8&theme=dark" alt="Docker, AWS, Git, Linux"/></td>
 </tr>
 </table>
 
@@ -144,7 +223,7 @@ class SakibHasan:
 <br/>
 
 <img src="assets/h-currently.svg" width="100%" alt="08 — Currently"/>
-<img src="assets/currently.svg" width="100%" alt="Building full-stack AI features at Acciptra; researching self-supervised learning; open to collaboration"/>
+<img src="assets/currently.svg" width="100%" alt="Fine-tuning Donut for Japanese receipt extraction at Acciptra; building KrishiRAG (GraphRAG vs. vector RAG); preparing a first-author manuscript on self-supervised malware classification; studying for an AWS certification"/>
 
 <br/>
 
